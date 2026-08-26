@@ -1,6 +1,7 @@
 import React, {useState} from "react";
 import InputForm from "./InputForm";
 
+// This is the ToDoList component, which renders a to-do list application. It uses the useState hook to manage the list of to-do items and provides functions to handle adding new items and deleting existing items. The component renders an InputForm for adding new items and displays the list of items with delete buttons for each item.
 const ToDoList = () => {
     const [formData, setFormData] = useState([]);
     
